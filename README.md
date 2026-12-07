@@ -1,7 +1,7 @@
 # A Study on Non-Performing Assets (NPA) at TJSB Sahakari Bank
 
-**MCom (Banking & Finance) research project, University of Mumbai, 2021–22**
-Suprit Tamhane · K.G. Joshi College of Arts & N.G. Bedekar College of Commerce, Thane
+**MCom (Banking & Finance) research project, University of Mumbai, 2021–22**  
+Suprit Tamhane · K.G. Joshi College of Arts & N.G. Bedekar College of Commerce, Thane  
 Guide: Mrs. Sipra Routaray
 
 📄 **[Read the full report (PDF)](NPA_Study_TJSB_Bank_MCom_Project_Report.pdf)**
